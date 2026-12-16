@@ -24,5 +24,5 @@ Aspiring **Network & Linux Infrastructure Engineer** focused on TCP/IP networkin
 
 ### 📌 Featured Networking & Lab Repositories
 1. **[lan-recon-cli](https://github.com)** — Multi-threaded Python CLI utility for local subnet discovery, ICMP ping sweeps, and TCP port auditing.
-2. **[net-diagnostics-toolkit](https://github.com)** *(In Progress)* — Automated Bash diagnostic tool for DNS latency checks, route tracing, and CSV throughput logging.
+2. **[net-diagnostic-toolkit](https://github.com)** — Automated Bash diagnostic tool for gateway latency checks, DNS query benchmarks, route hop counting, and CSV logging.
 3. **[packet-analysis-labs](https://github.com)** *(In Progress)* — Annotated `.pcap` captures and Wireshark protocol breakdowns covering TCP handshakes, DNS, and ARP.
